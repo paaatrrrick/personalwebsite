@@ -70,6 +70,9 @@ const Guestbook = () => {
                     ))}
                 </div>
             </div>
+            {needle && matchingEntries.length === 0 && (
+                <p className="guestbook-empty">No entries match "{query.trim()}".</p>
+            )}
             <ol className="guestbook-entries">
                 {sortedEntries.map((entry) => (
                     <li key={entry.id}>

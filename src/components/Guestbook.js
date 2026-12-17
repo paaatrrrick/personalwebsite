@@ -38,7 +38,7 @@ const Guestbook = () => {
     return (
         <main className="guestbook">
             <h1>Guestbook</h1>
-            <p className="guestbook-intro">Say hi. Entries show up right away, newest first. <a href="/guestbook/feed.xml">RSS</a></p>
+            <p className="guestbook-intro">Say hi. Entries show up right away, newest first.</p>
             <form className="guestbook-form" onSubmit={onSubmit}>
                 <label>
                     Name
